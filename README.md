@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-11-27 17:53 UTC
+**Last updated:** 2026-11-28 16:53 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **144** |
-| 🟢 Easy | 97 (67.4%) |
-| 🟡 Medium | 44 (30.6%) |
+| **Total Solved** | **145** |
+| 🟢 Easy | 98 (67.6%) |
+| 🟡 Medium | 44 (30.3%) |
 | 🔴 Hard | 3 (2.1%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `█████████████░░░░░░░` 97
+- 🟢 **Easy**: `██████████████░░░░░░` 98
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 72 |
-| Python | 61 |
+| Python | 62 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -117,6 +117,7 @@
 | 1293 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds) | 🟢 Easy | Python |
 | 1319 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | 🟢 Easy | Python |
 | 1421 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | 🟢 Easy | Python |
+| 1440 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers) | 🟢 Easy | Python |
 | 1446 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock) | 🟡 Medium | C++ |
 | 1476 | [Count Negative Numbers in a Sorted Matrix](https://leetcode.com/problems/count-negative-numbers-in-a-sorted-matrix) | 🟢 Easy | Python |
 | 1482 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | 🟢 Easy | Python |
