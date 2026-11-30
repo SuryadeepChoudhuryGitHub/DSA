@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-11-29 18:23 UTC
+**Last updated:** 2026-11-30 16:07 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **146** |
-| 🟢 Easy | 99 (67.8%) |
-| 🟡 Medium | 44 (30.1%) |
-| 🔴 Hard | 3 (2.1%) |
+| **Total Solved** | **147** |
+| 🟢 Easy | 100 (68.0%) |
+| 🟡 Medium | 44 (29.9%) |
+| 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 99
+- 🟢 **Easy**: `██████████████░░░░░░` 100
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 72 |
-| Python | 63 |
+| Python | 64 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -162,6 +162,7 @@
 | 2654 | [Count the Number of Vowel Strings in Range](https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range) | 🟢 Easy | Python |
 | 2825 | [Minimize String Length](https://leetcode.com/problems/minimize-string-length) | 🟢 Easy | Python |
 | 2903 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) | 🟡 Medium | C++ |
+| 3154 | [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i) | 🟢 Easy | Python |
 | 3371 | [Harshad Number](https://leetcode.com/problems/harshad-number) | 🟢 Easy | Python |
 | 3408 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i) | 🟢 Easy | Python |
 | 3541 | [Report Spam Message](https://leetcode.com/problems/report-spam-message) | 🟡 Medium | Python |
