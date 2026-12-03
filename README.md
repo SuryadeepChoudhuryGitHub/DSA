@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-01 17:57 UTC
+**Last updated:** 2026-12-03 18:05 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **148** |
-| 🟢 Easy | 101 (68.2%) |
-| 🟡 Medium | 44 (29.7%) |
+| **Total Solved** | **149** |
+| 🟢 Easy | 102 (68.5%) |
+| 🟡 Medium | 44 (29.5%) |
 | 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 101
+- 🟢 **Easy**: `██████████████░░░░░░` 102
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 72 |
-| Python | 65 |
+| Python | 66 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -107,6 +107,7 @@
 | 941 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity) | 🟢 Easy | Python |
 | 1013 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 Easy | C++ |
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | 🟡 Medium | C++ |
+| 1031 | [Add to Array-Form of Integer](https://leetcode.com/problems/add-to-array-form-of-integer) | 🟢 Easy | Python |
 | 1072 | [Next Greater Node In Linked List](https://leetcode.com/problems/next-greater-node-in-linked-list) | 🟡 Medium | C++ |
 | 1078 | [Remove Outermost Parentheses](https://leetcode.com/problems/remove-outermost-parentheses) | 🟢 Easy | C++ |
 | 1137 | [Height Checker](https://leetcode.com/problems/height-checker) | 🟢 Easy | Python |
