@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-03 18:05 UTC
+**Last updated:** 2026-12-04 18:08 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **149** |
-| 🟢 Easy | 102 (68.5%) |
-| 🟡 Medium | 44 (29.5%) |
+| **Total Solved** | **150** |
+| 🟢 Easy | 103 (68.7%) |
+| 🟡 Medium | 44 (29.3%) |
 | 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 102
+- 🟢 **Easy**: `██████████████░░░░░░` 103
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 72 |
+| C++ | 73 |
 | Python | 66 |
 | Unknown | 10 |
 | Java | 1 |
@@ -178,6 +178,7 @@
 | 4080 | [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k) | 🟢 Easy | Unknown |
 | 4107 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | 🟢 Easy | C++ |
 | 4256 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | 🟢 Easy | C++ |
+| 4264 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends) | 🟢 Easy | C++ |
 | 4297 | [Sum of Primes Between Number and Its Reverse](https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse) | 🟡 Medium | Python |
 | 4354 | [Unique Middle Element](https://leetcode.com/problems/unique-middle-element) | 🟢 Easy | C++ |
 | 4410 | [Count Integers Appearing in a Single Block](https://leetcode.com/problems/count-integers-appearing-in-a-single-block) | 🟢 Easy | C++ |
