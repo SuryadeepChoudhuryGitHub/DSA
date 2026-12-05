@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-04 18:08 UTC
+**Last updated:** 2026-12-05 18:02 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **150** |
-| 🟢 Easy | 103 (68.7%) |
-| 🟡 Medium | 44 (29.3%) |
+| **Total Solved** | **151** |
+| 🟢 Easy | 104 (68.9%) |
+| 🟡 Medium | 44 (29.1%) |
 | 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 103
+- 🟢 **Easy**: `██████████████░░░░░░` 104
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 73 |
+| C++ | 74 |
 | Python | 66 |
 | Unknown | 10 |
 | Java | 1 |
@@ -74,6 +74,7 @@
 | 240 | [Search a 2D Matrix II](https://leetcode.com/problems/search-a-2d-matrix-ii) | 🟡 Medium | C++ |
 | 258 | [Add Digits](https://leetcode.com/problems/add-digits) | 🟢 Easy | Python |
 | 268 | [Missing Number](https://leetcode.com/problems/missing-number) | 🟢 Easy | C++ |
+| 283 | [Move Zeroes](https://leetcode.com/problems/move-zeroes) | 🟢 Easy | C++ |
 | 287 | [Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number) | 🟡 Medium | C++ |
 | 347 | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements) | 🟡 Medium | C++ |
 | 349 | [Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays) | 🟢 Easy | Python |
