@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-05 18:02 UTC
+**Last updated:** 2026-12-06 18:01 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **151** |
-| 🟢 Easy | 104 (68.9%) |
-| 🟡 Medium | 44 (29.1%) |
+| **Total Solved** | **152** |
+| 🟢 Easy | 105 (69.1%) |
+| 🟡 Medium | 44 (28.9%) |
 | 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 104
+- 🟢 **Easy**: `██████████████░░░░░░` 105
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 74 |
-| Python | 66 |
+| Python | 67 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -163,6 +163,7 @@
 | 2608 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number) | 🟢 Easy | Python |
 | 2654 | [Count the Number of Vowel Strings in Range](https://leetcode.com/problems/count-the-number-of-vowel-strings-in-range) | 🟢 Easy | Python |
 | 2825 | [Minimize String Length](https://leetcode.com/problems/minimize-string-length) | 🟢 Easy | Python |
+| 2881 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator) | 🟢 Easy | Python |
 | 2903 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) | 🟡 Medium | C++ |
 | 3154 | [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i) | 🟢 Easy | Python |
 | 3194 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character) | 🟢 Easy | Python |
