@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-06 18:01 UTC
+**Last updated:** 2026-12-07 18:25 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **152** |
-| 🟢 Easy | 105 (69.1%) |
-| 🟡 Medium | 44 (28.9%) |
+| **Total Solved** | **153** |
+| 🟢 Easy | 106 (69.3%) |
+| 🟡 Medium | 44 (28.8%) |
 | 🔴 Hard | 3 (2.0%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 105
+- 🟢 **Easy**: `██████████████░░░░░░` 106
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 74 |
-| Python | 67 |
+| Python | 68 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -143,6 +143,7 @@
 | 1848 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | 🟢 Easy | Python |
 | 1878 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated) | 🟢 Easy | Python |
 | 1916 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Python |
+| 1960 | [Check if the Sentence Is Pangram](https://leetcode.com/problems/check-if-the-sentence-is-pangram) | 🟢 Easy | Python |
 | 2021 | [Remove All Occurrences of a Substring](https://leetcode.com/problems/remove-all-occurrences-of-a-substring) | 🟡 Medium | Java |
 | 2058 | [Concatenation of Array](https://leetcode.com/problems/concatenation-of-array) | 🟢 Easy | Python |
 | 2083 | [Three Divisors](https://leetcode.com/problems/three-divisors) | 🟢 Easy | C++ |
