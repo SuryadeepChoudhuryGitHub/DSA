@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-07 18:25 UTC
+**Last updated:** 2026-12-08 17:38 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **153** |
-| 🟢 Easy | 106 (69.3%) |
-| 🟡 Medium | 44 (28.8%) |
-| 🔴 Hard | 3 (2.0%) |
+| **Total Solved** | **154** |
+| 🟢 Easy | 107 (69.5%) |
+| 🟡 Medium | 44 (28.6%) |
+| 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 106
+- 🟢 **Easy**: `██████████████░░░░░░` 107
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 74 |
+| C++ | 75 |
 | Python | 68 |
 | Unknown | 10 |
 | Java | 1 |
@@ -138,6 +138,7 @@
 | 1677 | [Matrix Diagonal Sum](https://leetcode.com/problems/matrix-diagonal-sum) | 🟢 Easy | Python |
 | 1737 | [Maximum Nesting Depth of the Parentheses](https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses) | 🟢 Easy | C++ |
 | 1781 | [Check If Two String Arrays are Equivalent](https://leetcode.com/problems/check-if-two-string-arrays-are-equivalent) | 🟢 Easy | Python |
+| 1797 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation) | 🟢 Easy | C++ |
 | 1806 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament) | 🟢 Easy | C++ |
 | 1823 | [Determine if String Halves Are Alike](https://leetcode.com/problems/determine-if-string-halves-are-alike) | 🟢 Easy | Python |
 | 1848 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | 🟢 Easy | Python |
