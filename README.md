@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-08 17:38 UTC
+**Last updated:** 2026-12-09 17:50 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **154** |
-| 🟢 Easy | 107 (69.5%) |
-| 🟡 Medium | 44 (28.6%) |
+| **Total Solved** | **155** |
+| 🟢 Easy | 108 (69.7%) |
+| 🟡 Medium | 44 (28.4%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 107
+- 🟢 **Easy**: `██████████████░░░░░░` 108
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 75 |
-| Python | 68 |
+| Python | 69 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -175,6 +175,7 @@
 | 3567 | [Convert Date to Binary](https://leetcode.com/problems/convert-date-to-binary) | 🟢 Easy | Python |
 | 3723 | [Sum of Good Numbers](https://leetcode.com/problems/sum-of-good-numbers) | 🟢 Easy | C++ |
 | 3811 | [Reverse Degree of a String](https://leetcode.com/problems/reverse-degree-of-a-string) | 🟢 Easy | C++ |
+| 3817 | [Maximum Containers on a Ship](https://leetcode.com/problems/maximum-containers-on-a-ship) | 🟢 Easy | Python |
 | 3859 | [Maximum Product of Two Digits](https://leetcode.com/problems/maximum-product-of-two-digits) | 🟢 Easy | Python |
 | 3869 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index) | 🟢 Easy | Python |
 | 3914 | [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency) | 🟢 Easy | C++ |
