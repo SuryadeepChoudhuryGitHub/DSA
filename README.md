@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-09 17:50 UTC
+**Last updated:** 2026-12-10 17:29 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **155** |
-| 🟢 Easy | 108 (69.7%) |
-| 🟡 Medium | 44 (28.4%) |
+| **Total Solved** | **156** |
+| 🟢 Easy | 109 (69.9%) |
+| 🟡 Medium | 44 (28.2%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 108
+- 🟢 **Easy**: `██████████████░░░░░░` 109
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 75 |
+| C++ | 76 |
 | Python | 69 |
 | Unknown | 10 |
 | Java | 1 |
@@ -118,6 +118,7 @@
 | 1260 | [Day of the Year](https://leetcode.com/problems/day-of-the-year) | 🟢 Easy | Python |
 | 1293 | [Three Consecutive Odds](https://leetcode.com/problems/three-consecutive-odds) | 🟢 Easy | Python |
 | 1319 | [Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences) | 🟢 Easy | Python |
+| 1406 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer) | 🟢 Easy | C++ |
 | 1421 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits) | 🟢 Easy | Python |
 | 1440 | [Convert Integer to the Sum of Two No-Zero Integers](https://leetcode.com/problems/convert-integer-to-the-sum-of-two-no-zero-integers) | 🟢 Easy | Python |
 | 1446 | [Angle Between Hands of a Clock](https://leetcode.com/problems/angle-between-hands-of-a-clock) | 🟡 Medium | C++ |
