@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-10 17:29 UTC
+**Last updated:** 2026-12-11 18:04 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **156** |
-| 🟢 Easy | 109 (69.9%) |
-| 🟡 Medium | 44 (28.2%) |
+| **Total Solved** | **157** |
+| 🟢 Easy | 110 (70.1%) |
+| 🟡 Medium | 44 (28.0%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 109
+- 🟢 **Easy**: `██████████████░░░░░░` 110
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 76 |
+| C++ | 77 |
 | Python | 69 |
 | Unknown | 10 |
 | Java | 1 |
@@ -158,6 +158,7 @@
 | 2271 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | 🟡 Medium | C++ |
 | 2274 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two) | 🟢 Easy | Python |
 | 2491 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple) | 🟢 Easy | C++ |
+| 2507 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors) | 🟢 Easy | C++ |
 | 2541 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse) | 🟡 Medium | C++ |
 | 2542 | [Average Value of Even Numbers That Are Divisible by Three](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three) | 🟢 Easy | C++ |
 | 2551 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 Easy | C++ |
