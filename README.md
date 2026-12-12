@@ -2,28 +2,28 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-12 17:45 UTC
+**Last updated:** 2026-12-12 20:52 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **158** |
-| 🟢 Easy | 111 (70.3%) |
-| 🟡 Medium | 44 (27.8%) |
+| **Total Solved** | **159** |
+| 🟢 Easy | 111 (69.8%) |
+| 🟡 Medium | 45 (28.3%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
 - 🟢 **Easy**: `██████████████░░░░░░` 111
-- 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 44
+- 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
 ## Language Breakdown
 
 | Language | Solved |
 |---|---|
-| C++ | 78 |
+| C++ | 79 |
 | Python | 69 |
 | Unknown | 10 |
 | Java | 1 |
@@ -52,6 +52,7 @@
 | 102 | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal) | 🟡 Medium | C++ |
 | 104 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree) | 🟢 Easy | C++ |
 | 112 | [Path Sum](https://leetcode.com/problems/path-sum) | 🟢 Easy | C++ |
+| 113 | [Path Sum II](https://leetcode.com/problems/path-sum-ii) | 🟡 Medium | C++ |
 | 122 | [Best Time to Buy and Sell Stock II](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii) | 🟡 Medium | C++ |
 | 125 | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome) | 🟢 Easy | Python |
 | 129 | [Sum Root to Leaf Numbers](https://leetcode.com/problems/sum-root-to-leaf-numbers) | 🟡 Medium | C++ |
