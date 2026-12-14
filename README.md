@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-13 18:08 UTC
+**Last updated:** 2026-12-14 17:32 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **160** |
-| 🟢 Easy | 112 (70.0%) |
-| 🟡 Medium | 45 (28.1%) |
+| **Total Solved** | **161** |
+| 🟢 Easy | 113 (70.2%) |
+| 🟡 Medium | 45 (28.0%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 112
+- 🟢 **Easy**: `██████████████░░░░░░` 113
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 79 |
-| Python | 70 |
+| Python | 71 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -158,6 +158,7 @@
 | 2190 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence) | 🟢 Easy | Python |
 | 2199 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors) | 🟢 Easy | Python |
 | 2212 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array) | 🟡 Medium | C++ |
+| 2235 | [Capitalize the Title](https://leetcode.com/problems/capitalize-the-title) | 🟢 Easy | Python |
 | 2271 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | 🟡 Medium | C++ |
 | 2274 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two) | 🟢 Easy | Python |
 | 2491 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple) | 🟢 Easy | C++ |
