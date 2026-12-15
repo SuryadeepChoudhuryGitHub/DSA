@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-14 17:32 UTC
+**Last updated:** 2026-12-15 17:40 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **161** |
-| 🟢 Easy | 113 (70.2%) |
-| 🟡 Medium | 45 (28.0%) |
+| **Total Solved** | **162** |
+| 🟢 Easy | 114 (70.4%) |
+| 🟡 Medium | 45 (27.8%) |
 | 🔴 Hard | 3 (1.9%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 113
+- 🟢 **Easy**: `██████████████░░░░░░` 114
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 79 |
-| Python | 71 |
+| Python | 72 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -101,6 +101,7 @@
 | 627 | [Swap Sex of Employees](https://leetcode.com/problems/swap-sex-of-employees) | 🟢 Easy | Unknown |
 | 693 | [Binary Number with Alternating Bits](https://leetcode.com/problems/binary-number-with-alternating-bits) | 🟢 Easy | C++ |
 | 742 | [To Lower Case](https://leetcode.com/problems/to-lower-case) | 🟢 Easy | Python |
+| 745 | [Find Smallest Letter Greater Than Target](https://leetcode.com/problems/find-smallest-letter-greater-than-target) | 🟢 Easy | Python |
 | 782 | [Jewels and Stones](https://leetcode.com/problems/jewels-and-stones) | 🟢 Easy | C++ |
 | 861 | [Flipping an Image](https://leetcode.com/problems/flipping-an-image) | 🟢 Easy | C++ |
 | 882 | [Peak Index in a Mountain Array](https://leetcode.com/problems/peak-index-in-a-mountain-array) | 🟡 Medium | C++ |
