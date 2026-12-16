@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-15 17:40 UTC
+**Last updated:** 2026-12-16 17:53 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **162** |
-| 🟢 Easy | 114 (70.4%) |
-| 🟡 Medium | 45 (27.8%) |
-| 🔴 Hard | 3 (1.9%) |
+| **Total Solved** | **163** |
+| 🟢 Easy | 115 (70.6%) |
+| 🟡 Medium | 45 (27.6%) |
+| 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 114
+- 🟢 **Easy**: `██████████████░░░░░░` 115
 - 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 79 |
-| Python | 72 |
+| Python | 73 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -167,6 +167,7 @@
 | 2541 | [Sum of Number and Its Reverse](https://leetcode.com/problems/sum-of-number-and-its-reverse) | 🟡 Medium | C++ |
 | 2542 | [Average Value of Even Numbers That Are Divisible by Three](https://leetcode.com/problems/average-value-of-even-numbers-that-are-divisible-by-three) | 🟢 Easy | C++ |
 | 2551 | [Apply Operations to an Array](https://leetcode.com/problems/apply-operations-to-an-array) | 🟢 Easy | C++ |
+| 2556 | [Convert the Temperature](https://leetcode.com/problems/convert-the-temperature) | 🟢 Easy | Python |
 | 2575 | [Minimum Cuts to Divide a Circle](https://leetcode.com/problems/minimum-cuts-to-divide-a-circle) | 🟢 Easy | Python |
 | 2589 | [Maximum Value of a String in an Array](https://leetcode.com/problems/maximum-value-of-a-string-in-an-array) | 🟢 Easy | C++ |
 | 2608 | [Count the Digits That Divide a Number](https://leetcode.com/problems/count-the-digits-that-divide-a-number) | 🟢 Easy | Python |
