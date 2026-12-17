@@ -2,21 +2,21 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-16 17:53 UTC
+**Last updated:** 2026-12-17 18:09 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **163** |
-| 🟢 Easy | 115 (70.6%) |
-| 🟡 Medium | 45 (27.6%) |
+| **Total Solved** | **164** |
+| 🟢 Easy | 116 (70.7%) |
+| 🟡 Medium | 45 (27.4%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 115
-- 🟡 **Medium**: `██████░░░░░░░░░░░░░░` 45
+- 🟢 **Easy**: `██████████████░░░░░░` 116
+- 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
 ## Language Breakdown
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 79 |
-| Python | 73 |
+| Python | 74 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -146,6 +146,7 @@
 | 1797 | [Goal Parser Interpretation](https://leetcode.com/problems/goal-parser-interpretation) | 🟢 Easy | C++ |
 | 1806 | [Count of Matches in Tournament](https://leetcode.com/problems/count-of-matches-in-tournament) | 🟢 Easy | C++ |
 | 1823 | [Determine if String Halves Are Alike](https://leetcode.com/problems/determine-if-string-halves-are-alike) | 🟢 Easy | Python |
+| 1833 | [Find the Highest Altitude](https://leetcode.com/problems/find-the-highest-altitude) | 🟢 Easy | Python |
 | 1848 | [Sum of Unique Elements](https://leetcode.com/problems/sum-of-unique-elements) | 🟢 Easy | Python |
 | 1878 | [Check if Array Is Sorted and Rotated](https://leetcode.com/problems/check-if-array-is-sorted-and-rotated) | 🟢 Easy | Python |
 | 1916 | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph) | 🟢 Easy | Python |
