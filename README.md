@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-17 18:09 UTC
+**Last updated:** 2026-12-19 18:18 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **164** |
-| 🟢 Easy | 116 (70.7%) |
-| 🟡 Medium | 45 (27.4%) |
+| **Total Solved** | **165** |
+| 🟢 Easy | 117 (70.9%) |
+| 🟡 Medium | 45 (27.3%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 116
+- 🟢 **Easy**: `██████████████░░░░░░` 117
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 79 |
-| Python | 74 |
+| Python | 75 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -136,6 +136,7 @@
 | 1585 | [The kth Factor of n](https://leetcode.com/problems/the-kth-factor-of-n) | 🟡 Medium | Python |
 | 1603 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | 🟢 Easy | Python |
 | 1619 | [Path Crossing](https://leetcode.com/problems/path-crossing) | 🟢 Easy | Python |
+| 1626 | [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence) | 🟢 Easy | Python |
 | 1635 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | 🟢 Easy | Python |
 | 1636 | [Number of Substrings With Only 1s](https://leetcode.com/problems/number-of-substrings-with-only-1s) | 🟡 Medium | C++ |
 | 1651 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | 🟢 Easy | Python |
