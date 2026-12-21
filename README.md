@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-20 18:15 UTC
+**Last updated:** 2026-12-21 17:12 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **166** |
-| 🟢 Easy | 118 (71.1%) |
-| 🟡 Medium | 45 (27.1%) |
+| **Total Solved** | **167** |
+| 🟢 Easy | 119 (71.3%) |
+| 🟡 Medium | 45 (26.9%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 118
+- 🟢 **Easy**: `██████████████░░░░░░` 119
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 80 |
-| Python | 75 |
+| Python | 76 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -178,6 +178,7 @@
 | 2825 | [Minimize String Length](https://leetcode.com/problems/minimize-string-length) | 🟢 Easy | Python |
 | 2881 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator) | 🟢 Easy | Python |
 | 2903 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) | 🟡 Medium | C++ |
+| 2977 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 Easy | Python |
 | 3154 | [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i) | 🟢 Easy | Python |
 | 3194 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character) | 🟢 Easy | Python |
 | 3371 | [Harshad Number](https://leetcode.com/problems/harshad-number) | 🟢 Easy | Python |
