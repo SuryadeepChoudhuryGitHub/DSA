@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-21 17:12 UTC
+**Last updated:** 2026-12-22 18:18 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **167** |
-| 🟢 Easy | 119 (71.3%) |
-| 🟡 Medium | 45 (26.9%) |
+| **Total Solved** | **168** |
+| 🟢 Easy | 120 (71.4%) |
+| 🟡 Medium | 45 (26.8%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 119
+- 🟢 **Easy**: `██████████████░░░░░░` 120
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 80 |
-| Python | 76 |
+| Python | 77 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -129,6 +129,7 @@
 | 1482 | [How Many Numbers Are Smaller Than the Current Number](https://leetcode.com/problems/how-many-numbers-are-smaller-than-the-current-number) | 🟢 Easy | Python |
 | 1496 | [Lucky Numbers in a Matrix](https://leetcode.com/problems/lucky-numbers-in-a-matrix) | 🟢 Easy | Python |
 | 1510 | [Find Lucky Integer in an Array](https://leetcode.com/problems/find-lucky-integer-in-an-array) | 🟢 Easy | Python |
+| 1524 | [String Matching in an Array](https://leetcode.com/problems/string-matching-in-an-array) | 🟢 Easy | Python |
 | 1537 | [Maximum Score After Splitting a String](https://leetcode.com/problems/maximum-score-after-splitting-a-string) | 🟢 Easy | Python |
 | 1560 | [Number of Students Doing Homework at a Given Time](https://leetcode.com/problems/number-of-students-doing-homework-at-a-given-time) | 🟢 Easy | C++ |
 | 1574 | [Maximum Product of Two Elements in an Array](https://leetcode.com/problems/maximum-product-of-two-elements-in-an-array) | 🟢 Easy | Python |
