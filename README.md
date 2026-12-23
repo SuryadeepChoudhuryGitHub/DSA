@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-22 18:18 UTC
+**Last updated:** 2026-12-23 17:27 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **168** |
-| 🟢 Easy | 120 (71.4%) |
-| 🟡 Medium | 45 (26.8%) |
+| **Total Solved** | **169** |
+| 🟢 Easy | 121 (71.6%) |
+| 🟡 Medium | 45 (26.6%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 120
+- 🟢 **Easy**: `██████████████░░░░░░` 121
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 80 |
-| Python | 77 |
+| Python | 78 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -108,6 +108,7 @@
 | 898 | [Transpose Matrix](https://leetcode.com/problems/transpose-matrix) | 🟢 Easy | C++ |
 | 908 | [Middle of the Linked List](https://leetcode.com/problems/middle-of-the-linked-list) | 🟢 Easy | C++ |
 | 909 | [Stone Game](https://leetcode.com/problems/stone-game) | 🟡 Medium | C++ |
+| 920 | [Uncommon Words from Two Sentences](https://leetcode.com/problems/uncommon-words-from-two-sentences) | 🟢 Easy | Python |
 | 941 | [Sort Array By Parity](https://leetcode.com/problems/sort-array-by-parity) | 🟢 Easy | Python |
 | 1013 | [Fibonacci Number](https://leetcode.com/problems/fibonacci-number) | 🟢 Easy | C++ |
 | 1014 | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin) | 🟡 Medium | C++ |
