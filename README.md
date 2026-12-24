@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-23 17:27 UTC
+**Last updated:** 2026-12-24 17:45 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **169** |
-| 🟢 Easy | 121 (71.6%) |
-| 🟡 Medium | 45 (26.6%) |
+| **Total Solved** | **170** |
+| 🟢 Easy | 122 (71.8%) |
+| 🟡 Medium | 45 (26.5%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 121
+- 🟢 **Easy**: `██████████████░░░░░░` 122
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 80 |
-| Python | 78 |
+| Python | 79 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -92,6 +92,7 @@
 | 520 | [Detect Capital](https://leetcode.com/problems/detect-capital) | 🟢 Easy | Python |
 | 528 | [Swapping Nodes in a Linked List](https://leetcode.com/problems/swapping-nodes-in-a-linked-list) | 🟡 Medium | C++ |
 | 551 | [Student Attendance Record I](https://leetcode.com/problems/student-attendance-record-i) | 🟢 Easy | Python |
+| 557 | [Reverse Words in a String III](https://leetcode.com/problems/reverse-words-in-a-string-iii) | 🟢 Easy | Python |
 | 560 | [Subarray Sum Equals K](https://leetcode.com/problems/subarray-sum-equals-k) | 🟡 Medium | C++ |
 | 566 | [Reshape the Matrix](https://leetcode.com/problems/reshape-the-matrix) | 🟢 Easy | C++ |
 | 575 | [Distribute Candies](https://leetcode.com/problems/distribute-candies) | 🟢 Easy | Python |
