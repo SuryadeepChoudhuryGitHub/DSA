@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-24 17:45 UTC
+**Last updated:** 2026-12-26 18:12 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **170** |
-| 🟢 Easy | 122 (71.8%) |
-| 🟡 Medium | 45 (26.5%) |
+| **Total Solved** | **171** |
+| 🟢 Easy | 123 (71.9%) |
+| 🟡 Medium | 45 (26.3%) |
 | 🔴 Hard | 3 (1.8%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 122
+- 🟢 **Easy**: `██████████████░░░░░░` 123
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 80 |
-| Python | 79 |
+| Python | 80 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -184,6 +184,7 @@
 | 2977 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 Easy | Python |
 | 3154 | [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i) | 🟢 Easy | Python |
 | 3194 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character) | 🟢 Easy | Python |
+| 3312 | [Number of Changing Keys](https://leetcode.com/problems/number-of-changing-keys) | 🟢 Easy | Python |
 | 3371 | [Harshad Number](https://leetcode.com/problems/harshad-number) | 🟢 Easy | Python |
 | 3408 | [Count the Number of Special Characters I](https://leetcode.com/problems/count-the-number-of-special-characters-i) | 🟢 Easy | Python |
 | 3541 | [Report Spam Message](https://leetcode.com/problems/report-spam-message) | 🟡 Medium | Python |
