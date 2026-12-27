@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-26 18:12 UTC
+**Last updated:** 2026-12-27 17:22 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **171** |
-| 🟢 Easy | 123 (71.9%) |
-| 🟡 Medium | 45 (26.3%) |
-| 🔴 Hard | 3 (1.8%) |
+| **Total Solved** | **172** |
+| 🟢 Easy | 124 (72.1%) |
+| 🟡 Medium | 45 (26.2%) |
+| 🔴 Hard | 3 (1.7%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 123
+- 🟢 **Easy**: `██████████████░░░░░░` 124
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| C++ | 80 |
+| C++ | 81 |
 | Python | 80 |
 | Unknown | 10 |
 | Java | 1 |
@@ -140,6 +140,7 @@
 | 1603 | [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array) | 🟢 Easy | Python |
 | 1619 | [Path Crossing](https://leetcode.com/problems/path-crossing) | 🟢 Easy | Python |
 | 1626 | [Can Make Arithmetic Progression From Sequence](https://leetcode.com/problems/can-make-arithmetic-progression-from-sequence) | 🟢 Easy | Python |
+| 1630 | [Count Odd Numbers in an Interval Range](https://leetcode.com/problems/count-odd-numbers-in-an-interval-range) | 🟢 Easy | C++ |
 | 1635 | [Number of Good Pairs](https://leetcode.com/problems/number-of-good-pairs) | 🟢 Easy | Python |
 | 1636 | [Number of Substrings With Only 1s](https://leetcode.com/problems/number-of-substrings-with-only-1s) | 🟡 Medium | C++ |
 | 1651 | [Shuffle String](https://leetcode.com/problems/shuffle-string) | 🟢 Easy | Python |
