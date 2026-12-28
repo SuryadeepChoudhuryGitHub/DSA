@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-27 17:22 UTC
+**Last updated:** 2026-12-28 17:43 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **172** |
-| 🟢 Easy | 124 (72.1%) |
-| 🟡 Medium | 45 (26.2%) |
+| **Total Solved** | **173** |
+| 🟢 Easy | 125 (72.3%) |
+| 🟡 Medium | 45 (26.0%) |
 | 🔴 Hard | 3 (1.7%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 124
+- 🟢 **Easy**: `██████████████░░░░░░` 125
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | C++ | 81 |
-| Python | 80 |
+| Python | 81 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -168,6 +168,7 @@
 | 2235 | [Capitalize the Title](https://leetcode.com/problems/capitalize-the-title) | 🟢 Easy | Python |
 | 2271 | [Rearrange Array Elements by Sign](https://leetcode.com/problems/rearrange-array-elements-by-sign) | 🟡 Medium | C++ |
 | 2274 | [Keep Multiplying Found Values by Two](https://leetcode.com/problems/keep-multiplying-found-values-by-two) | 🟢 Easy | Python |
+| 2288 | [Count Operations to Obtain Zero](https://leetcode.com/problems/count-operations-to-obtain-zero) | 🟢 Easy | Python |
 | 2391 | [Strong Password Checker II](https://leetcode.com/problems/strong-password-checker-ii) | 🟢 Easy | C++ |
 | 2491 | [Smallest Even Multiple](https://leetcode.com/problems/smallest-even-multiple) | 🟢 Easy | C++ |
 | 2507 | [Number of Common Factors](https://leetcode.com/problems/number-of-common-factors) | 🟢 Easy | C++ |
