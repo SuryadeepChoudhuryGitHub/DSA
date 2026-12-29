@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-28 17:43 UTC
+**Last updated:** 2026-12-29 17:24 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **173** |
-| 🟢 Easy | 125 (72.3%) |
-| 🟡 Medium | 45 (26.0%) |
+| **Total Solved** | **174** |
+| 🟢 Easy | 126 (72.4%) |
+| 🟡 Medium | 45 (25.9%) |
 | 🔴 Hard | 3 (1.7%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 125
+- 🟢 **Easy**: `██████████████░░░░░░` 126
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,8 +23,8 @@
 
 | Language | Solved |
 |---|---|
+| Python | 82 |
 | C++ | 81 |
-| Python | 81 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -198,6 +198,7 @@
 | 3869 | [Smallest Index With Digit Sum Equal to Index](https://leetcode.com/problems/smallest-index-with-digit-sum-equal-to-index) | 🟢 Easy | Python |
 | 3914 | [Check if Any Element Has Prime Frequency](https://leetcode.com/problems/check-if-any-element-has-prime-frequency) | 🟢 Easy | C++ |
 | 3918 | [Check Divisibility by Digit Sum and Product](https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product) | 🟢 Easy | Python |
+| 4009 | [Bitwise OR of Even Numbers in an Array](https://leetcode.com/problems/bitwise-or-of-even-numbers-in-an-array) | 🟢 Easy | Python |
 | 4080 | [Smallest Missing Multiple of K](https://leetcode.com/problems/smallest-missing-multiple-of-k) | 🟢 Easy | Unknown |
 | 4107 | [Find Missing Elements](https://leetcode.com/problems/find-missing-elements) | 🟢 Easy | C++ |
 | 4256 | [Construct Uniform Parity Array I](https://leetcode.com/problems/construct-uniform-parity-array-i) | 🟢 Easy | C++ |
