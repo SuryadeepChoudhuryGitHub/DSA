@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-29 17:24 UTC
+**Last updated:** 2026-12-30 18:04 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **174** |
-| 🟢 Easy | 126 (72.4%) |
-| 🟡 Medium | 45 (25.9%) |
+| **Total Solved** | **175** |
+| 🟢 Easy | 127 (72.6%) |
+| 🟡 Medium | 45 (25.7%) |
 | 🔴 Hard | 3 (1.7%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `██████████████░░░░░░` 126
+- 🟢 **Easy**: `███████████████░░░░░` 127
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -23,7 +23,7 @@
 
 | Language | Solved |
 |---|---|
-| Python | 82 |
+| Python | 83 |
 | C++ | 81 |
 | Unknown | 10 |
 | Java | 1 |
@@ -183,6 +183,7 @@
 | 2825 | [Minimize String Length](https://leetcode.com/problems/minimize-string-length) | 🟢 Easy | Python |
 | 2881 | [Split Strings by Separator](https://leetcode.com/problems/split-strings-by-separator) | 🟢 Easy | Python |
 | 2903 | [Insert Greatest Common Divisors in Linked List](https://leetcode.com/problems/insert-greatest-common-divisors-in-linked-list) | 🟡 Medium | C++ |
+| 2917 | [Count Pairs Whose Sum is Less than Target](https://leetcode.com/problems/count-pairs-whose-sum-is-less-than-target) | 🟢 Easy | Python |
 | 2977 | [Check if a String Is an Acronym of Words](https://leetcode.com/problems/check-if-a-string-is-an-acronym-of-words) | 🟢 Easy | Python |
 | 3154 | [Maximum Value of an Ordered Triplet I](https://leetcode.com/problems/maximum-value-of-an-ordered-triplet-i) | 🟢 Easy | Python |
 | 3194 | [Find Words Containing Character](https://leetcode.com/problems/find-words-containing-character) | 🟢 Easy | Python |
