@@ -2,20 +2,20 @@
 
 > Auto-generated from this repo's LeetSync submissions. Do not edit by hand — run `scripts/generate_stats.py` (or push a new solution) to refresh.
 
-**Last updated:** 2026-12-30 18:04 UTC
+**Last updated:** 2027-01-01 18:19 UTC
 
 ## Overview
 
 | Metric | Count |
 |---|---|
-| **Total Solved** | **175** |
-| 🟢 Easy | 127 (72.6%) |
-| 🟡 Medium | 45 (25.7%) |
+| **Total Solved** | **176** |
+| 🟢 Easy | 128 (72.7%) |
+| 🟡 Medium | 45 (25.6%) |
 | 🔴 Hard | 3 (1.7%) |
 
 ## Difficulty Breakdown
 
-- 🟢 **Easy**: `███████████████░░░░░` 127
+- 🟢 **Easy**: `███████████████░░░░░` 128
 - 🟡 **Medium**: `█████░░░░░░░░░░░░░░░` 45
 - 🔴 **Hard**: `░░░░░░░░░░░░░░░░░░░░` 3
 
@@ -24,7 +24,7 @@
 | Language | Solved |
 |---|---|
 | Python | 83 |
-| C++ | 81 |
+| C++ | 82 |
 | Unknown | 10 |
 | Java | 1 |
 
@@ -162,6 +162,7 @@
 | 2099 | [Number of Strings That Appear as Substrings in Word](https://leetcode.com/problems/number-of-strings-that-appear-as-substrings-in-word) | 🟢 Easy | Python |
 | 2106 | [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array) | 🟢 Easy | Python |
 | 2116 | [Count Number of Pairs With Absolute Difference K](https://leetcode.com/problems/count-number-of-pairs-with-absolute-difference-k) | 🟢 Easy | Python |
+| 2137 | [Final Value of Variable After Performing Operations](https://leetcode.com/problems/final-value-of-variable-after-performing-operations) | 🟢 Easy | C++ |
 | 2190 | [Count Common Words With One Occurrence](https://leetcode.com/problems/count-common-words-with-one-occurrence) | 🟢 Easy | Python |
 | 2199 | [Two Furthest Houses With Different Colors](https://leetcode.com/problems/two-furthest-houses-with-different-colors) | 🟢 Easy | Python |
 | 2212 | [Removing Minimum and Maximum From Array](https://leetcode.com/problems/removing-minimum-and-maximum-from-array) | 🟡 Medium | C++ |
